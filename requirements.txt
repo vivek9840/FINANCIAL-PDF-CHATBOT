@@ -1,0 +1,13 @@
+langchain==0.1.0
+langchain-google-genai==0.0.6
+langchain-community
+google-generativeai
+pypdf2
+PyPDF2
+faiss-cpu
+python-dotenv==1.0.0
+streamlit
+sentence-transformers
+tqdm==4.66.4
+requests==2.31.0
+torch

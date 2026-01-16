@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Virtual environment
+venv/
+
+# Environment variables
+# .env
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PDFs and large files (optional but recommended)
+
+# FAISS index files (if you save them)
+*.faiss
+faiss_index/
+
+# Logs
+*.log
+
+# Build/dist
+build/
+dist/
+*.egg-info/
+
+.bash
